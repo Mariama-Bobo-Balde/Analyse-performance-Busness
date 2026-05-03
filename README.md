@@ -2,6 +2,9 @@
 
 > Suite complète d'analyse commerciale — Python · Power BI · Pandas
 
+> ⚠️ Les données utilisées sont fictives — projet à des fins de démonstration.
+
+
 ---
 
 ## Aperçu
