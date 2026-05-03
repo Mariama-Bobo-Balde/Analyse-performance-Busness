@@ -43,7 +43,7 @@ Analyse Top/Bottom des produits — identifier ce qui performe et ce qui pèse s
 ### 💰 CA par catégories
 Répartition du chiffre d'affaires par catégorie de produits pour optimiser le mix commercial.
 
-![CA par catégories](img/CA%20par%20cat%C3%A9gories.png)
+![CA par catégories](img/CA_par_categories.png)
 
 ---
 
@@ -64,7 +64,7 @@ Répartition du chiffre d'affaires par catégorie de produits pour optimiser le 
 Analyse-performance-Busness/
 │
 ├── img/
-│ ├── CA par catégories.png
+│ ├── CA_par_catégories.png
 │ ├── panier_moyen.png
 │ ├── performance_produits.png
 │ ├── tendace_ventes.png
