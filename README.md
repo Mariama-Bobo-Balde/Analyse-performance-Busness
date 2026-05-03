@@ -1,6 +1,6 @@
 # Analyse de Performance Business
 
-> Suite complète d'analyse commerciale — Python · Matplotlib/Seaborn · Pandas
+> Suite complète d'analyse commerciale — Python · Power BI · Pandas
 
 ---
 
@@ -15,35 +15,35 @@ Ce projet propose une analyse approfondie des performances commerciales d'une en
 ### 📈 Tendance des ventes
 Identification des pics et creux saisonniers pour anticiper les périodes de forte et faible activité.
 
-![Tendance des ventes](image/tendace_ventes.png)
+![Tendance des ventes](img/tendace_ventes.png)
 
 ---
 
 ### 🏆 Top clients
 Segmentation des clients selon leur contribution au chiffre d'affaires — identification des 20% qui génèrent 80% du CA.
 
-![Top clients](image/top_clients.png)
+![Top clients](img/top_clients.png)
 
 ---
 
 ### 🛒 Panier moyen
 Calcul et visualisation du panier moyen par client pour orienter la politique tarifaire et les actions commerciales.
 
-![Panier moyen](image/panier_moyen.png)
+![Panier moyen](img/panier_moyen.png)
 
 ---
 
 ### 📦 Performance produits
 Analyse Top/Bottom des produits — identifier ce qui performe et ce qui pèse sur les stocks.
 
-![Performance produits](image/performance_produits.png)
+![Performance produits](img/performance_produits.png)
 
 ---
 
 ### 💰 CA par catégories
 Répartition du chiffre d'affaires par catégorie de produits pour optimiser le mix commercial.
 
-![CA par catégories](image/CA par catégories.png)
+![CA par catégories](img/CA%20par%20cat%C3%A9gories.png)
 
 ---
 
@@ -63,7 +63,7 @@ Répartition du chiffre d'affaires par catégorie de produits pour optimiser le 
 ```
 Analyse-performance-Busness/
 │
-├── image/
+├── img/
 │ ├── CA par catégories.png
 │ ├── panier_moyen.png
 │ ├── performance_produits.png
@@ -94,4 +94,3 @@ Analyse-performance-Busness/
 **Mariama Bobo Baldé** — Data Analyst Freelance
 📧 mariama.balde.data@gmail.com
 🔗 [Portfolio](https://mariama-bobo-balde.github.io) · [GitHub](https://github.com/Mariama-Bobo-Balde)
-
