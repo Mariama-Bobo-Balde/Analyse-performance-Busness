@@ -1,33 +1,97 @@
-# Analyse de Performance Business (Python & Power BI)
+# Analyse de Performance Business
 
-Ce projet propose une solution complète d'analyse de données commerciales, combinant la puissance de calcul de **Python** pour le traitement et la clarté visuelle de **Power BI** pour le reporting. L'objectif est de transformer des données brutes en indicateurs stratégiques d'aide à la décision.
+> Suite complète d'analyse commerciale — Python · Matplotlib/Seaborn · Pandas
 
-## 📈 Vue d'ensemble du Projet
-À partir du jeu de données `sales_2.csv`, ce projet automatise l'extraction de KPIs (Indicateurs Clés de Performance) critiques pour la gestion d'entreprise, une compétence centrale développée durant ma **Licence MIAGE**.
+---
 
-## 📁 Structure des Analyses (Scripts Python)
-Le projet se découpe en 5 modules d'analyse spécifiques pour couvrir l'ensemble de la performance business :
+## Aperçu
 
-1. **`analyse_sales.py`** : Prétraitement des données, nettoyage et calcul du Chiffre d'Affaires global.
-2. **`panier_moyen.py`** : Étude du comportement d'achat par client pour optimiser la stratégie de prix et de revenus.
-3. **`analyse_temporelle.py`** : Identification de la saisonnalité et modélisation des cycles de vente (prévision des pics).
-4. **`segmentation_client.py`** : Classification des contributeurs (Top/Bottom clients) pour cibler les actions marketing.
-5. **`performance_catalogue.py`** : Analyse de la rotation des produits pour l'optimisation des stocks et du catalogue.
+Ce projet propose une analyse approfondie des performances commerciales d'une entreprise à travers 5 modules Python indépendants. Chaque module cible un axe stratégique clé et produit des visualisations exploitables directement par les décideurs.
 
-## 📊 Business Intelligence (Power BI)
-Les résultats extraits par les scripts Python sont consolidés dans des tableaux de bord **Power BI**. Cette approche permet :
-- Une visualisation dynamique de la performance commerciale.
-- Le filtrage interactif des données par période, client ou catégorie.
-- Un pilotage précis des systèmes d'information critiques.
+---
 
-## 🛠 Stack Technique
-- **Langage** : Python (Pandas, Matplotlib, Seaborn)
-- **Outil BI** : Power BI Desktop
-- **Gestion de données** : CSV / Modélisation SQL
-- **Contrôle de version** : Git / VS Code
+## Résultats & Visualisations
 
-## 🚀 Installation
-1. Clonez le dépôt :
-   ```bash
-   git clone [https://github.com/Mariama-Bobo-Balde/Analyse-Performance-Business.git](https://github.com/Mariama-Bobo-Balde/Analyse-Performance-Business.git)
+### 📈 Tendance des ventes
+Identification des pics et creux saisonniers pour anticiper les périodes de forte et faible activité.
+
+![Tendance des ventes](image/tendace_ventes.png)
+
+---
+
+### 🏆 Top clients
+Segmentation des clients selon leur contribution au chiffre d'affaires — identification des 20% qui génèrent 80% du CA.
+
+![Top clients](image/top_clients.png)
+
+---
+
+### 🛒 Panier moyen
+Calcul et visualisation du panier moyen par client pour orienter la politique tarifaire et les actions commerciales.
+
+![Panier moyen](image/panier_moyen.png)
+
+---
+
+### 📦 Performance produits
+Analyse Top/Bottom des produits — identifier ce qui performe et ce qui pèse sur les stocks.
+
+![Performance produits](image/performance_produits.png)
+
+---
+
+### 💰 CA par catégories
+Répartition du chiffre d'affaires par catégorie de produits pour optimiser le mix commercial.
+
+![CA par catégories](image/CA par catégories.png)
+
+---
+
+## Stack technique
+
+| Outil | Usage |
+|---|---|
+| Python | Traitement et analyse des données |
+| Pandas | Manipulation des DataFrames |
+| Matplotlib / Seaborn | Visualisations et graphiques |
+| CSV | Source de données |
+
+---
+
+## Structure du projet
+
+```
+Analyse-performance-Busness/
+│
+├── image/
+│ ├── CA par catégories.png
+│ ├── panier_moyen.png
+│ ├── performance_produits.png
+│ ├── tendace_ventes.png
+│ └── top_clients.png
+│
+├── analyse_ventes.py
+├── analyse_temporelle.py
+├── panier_moyen.py
+├── performance_produits.py
+├── top_clients.py
+├── ventes_2.csv
+└── README.md
+```
+
+---
+
+## Insights clés
+
+- **Saisonnalité** : pics de ventes identifiés sur certaines périodes — permet d'anticiper les stocks
+- **Concentration client** : les top clients concentrent l'essentiel du CA — risque de dépendance à surveiller
+- **Catalogue** : certains produits sous-performent chroniquement — candidats à l'optimisation ou retrait
+
+---
+
+## Auteure
+
+**Mariama Bobo Baldé** — Data Analyst Freelance
+📧 mariama.balde.data@gmail.com
+🔗 [Portfolio](https://mariama-bobo-balde.github.io) · [GitHub](https://github.com/Mariama-Bobo-Balde)
 
